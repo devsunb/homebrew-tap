@@ -2,7 +2,14 @@ class KanataVkAgent < Formula
   desc "Control kanata virtual keys to enable apps and input source aware key mapping"
   homepage "https://github.com/devsunb/kanata-vk-agent"
   license "GPL-3.0-or-later"
-  version "0.1.0"
+
+  head do
+    url "https://github.com/devsunb/kanata-vk-agent.git", branch: "main"
+
+    depends_on "rust" => :build
+  end
+
+  depends_on :macos
 
   on_macos do
     if Hardware::CPU.intel?
@@ -12,11 +19,6 @@ class KanataVkAgent < Formula
       url "https://github.com/devsunb/kanata-vk-agent/releases/download/v0.1.0/kanata-vk-agent_aarch64.tar.gz"
       sha256 "56e9b8e582552ce2fe05aafdfef1566c35b3b283650a36e98ae18e793af5a589"
     end
-  end
-
-  head "https://github.com/devsunb/kanata-vk-agent.git", branch: "main"
-  head do
-    depends_on "rust" => :build
   end
 
   def install
