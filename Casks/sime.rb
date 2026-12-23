@@ -1,6 +1,6 @@
 cask "sime" do
-  version "0.2.3"
-  sha256 "78995445192026ace1e132e69b4e1e898106cf34bb61158f71217f2dafe2e0dd"
+  version "0.2.4"
+  sha256 "9e97c58c347d2b554c1497c9fcf36e7980797a733f848bded40230c04280158e"
 
   url "https://github.com/devsunb/sime/releases/download/v#{version}/Sime-#{version}.zip"
   name "Sime"
